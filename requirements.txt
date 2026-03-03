@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly
+biopython
+python-dotenv
+langchain-groq
+langgraph
+langchain-community
+langchain-huggingface
+chromadb
+langchainhub
+sentence-transformers

@@ -1,0 +1,29 @@
+[project]
+name = "bio-ai-expert"
+version = "0.1.0"
+description = "A Genomic RAG Agent using LangGraph and Groq"
+authors = [{name = "Your Name"}]
+dependencies = [
+    "streamlit",
+    "pandas",
+    "plotly",
+    "biopython",
+    "python-dotenv",
+    "langchain-groq",
+    "langgraph",
+    "langchain-community",
+    "langchain-huggingface",
+    "chromadb",
+]
+
+[tool.streamlit]
+theme.primaryColor = "#F63366"
+theme.backgroundColor = "#FFFFFF"
+theme.secondaryBackgroundColor = "#F0F2F6"
+theme.textColor = "#262730"
+theme.font = "sans serif"
+
+[server]
+headless = true
+port = 8501
+enableCORS = false
